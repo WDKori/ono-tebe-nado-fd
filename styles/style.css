@@ -1,7 +1,6 @@
 /* место для вашего кода */
 .header {
   max-width: 1052px;
-  height: 105px;
   margin: 92px auto 96px;
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
@@ -74,24 +73,24 @@
   background-size: cover;
   background-position: -140px top;
   color: #fff;
-  z-index: -1;
+  padding: 165px 50px 50px 50px;
+  z-index: 0;
 }
 
 .overlay {
   position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(0, 0, 0, 0.6);
 }
 
 .cover__title {
-  position: absolute;
   display: flex;
   flex-direction: column;
   row-gap: 20px;
   width: 1000px;
-  min-height: 355px;
-  margin: 165px 50px 237px;
+  margin: auto auto;
   z-index: 1;
 }
 
@@ -111,7 +110,7 @@
 
 .cover__title__text-left {
   display: flex;
-  line-height: 115px;
+  line-height: 114px;
 }
 
 .letter-spacing-extended {
@@ -124,7 +123,9 @@
 }
 
 .aligned-text_center {
-  line-height: 100px;
+  text-align: center;
+  text-indent: 0.3em;
+  line-height: 114px;
 }
 
 .cover__title__right__container {
@@ -133,9 +134,9 @@
 }
 
 .aligned-text_right {
-  display: flex;
-  justify-content: end;
-  line-height: 100px;
+  text-align: right;
+  line-height: 114px;
+  margin-right: -0.3em;
 }
 
 .no-letter-spacing {
@@ -144,15 +145,12 @@
 
 .cover__description {
   width: 1000px;
-  margin: 0 50px 0;
-  position: absolute;
-  top: 655px;
   display: flex;
+  margin-top: 106px;
   justify-content: space-between;
 }
 .cover__description-text {
-  padding-top: 12px;
-  padding-left: 28px;
+  margin: auto 0;
   font-weight: 400;
   text-transform: uppercase;
   font-size: 22px;
@@ -173,7 +171,7 @@
 }
 
 .lots {
-  margin: 179px auto 146px;
+  margin: 179px auto 120px;
   width: 1052px;
 }
 
@@ -182,13 +180,14 @@
   margin-bottom: 27px;
   text-transform: uppercase;
   font-size: 40px;
-  font-weight: 700px;
+  font-weight: 700;
 }
 
 .lots__card-list {
   display: flex;
   justify-content: space-between;
-  row-gap: 25px;
+  gap: 25px;
+  flex-wrap: wrap;
   margin-bottom: 30px;
 }
 
@@ -199,20 +198,21 @@
 .card {
   position: relative;
   width: 334px;
-  min-height: 563px;
+  min-height: 596px;
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: -115px top;
 }
 
 .card_type_film {
   background-image: url(../images/card-lot-01.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: -100px top;
 }
 
 .card__title {
-  position: absolute;
-  top: 51px;
-  left: 40px;
   max-width: 254px;
   font-family: 'Raleway', sans-serif;
   color: #fff;
@@ -224,9 +224,6 @@
 }
 
 .card__text {
-  position: absolute;
-  bottom: 48px;
-  left: 40px;
   max-width: 254px;
   font-family: 'Raleway', sans-serif;
   color: #fff;
@@ -236,16 +233,10 @@
 
 .card_type_book {
   background-image: url(../images/card-lot-02.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: -100px top;
 }
 
 .card_type_picture {
   background-image: url(../images/card-lot-03.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: -100px top;
 }
 
 .lots__look-more-link {
@@ -260,7 +251,6 @@
 
 .about {
   width: 1052px;
-  min-height: 595px;
   margin: 0 auto 180px;
 }
 
@@ -304,9 +294,10 @@
   font-size: 20px;
   color: black;
   line-height: 24px;
+  letter-spacing: 0%;
 }
 
-.about__second-paragraph {
+.about__paragraph {
   margin-top: 24px;
 }
 
