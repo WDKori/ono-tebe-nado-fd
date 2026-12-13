@@ -83,6 +83,7 @@
   width: 100%;
   height: 100%;
   background-color: rgba(0, 0, 0, 0.6);
+  z-index: -1;
 }
 
 .cover__title {
@@ -92,11 +93,6 @@
   width: 1000px;
   margin: auto auto;
   z-index: 1;
-}
-
-.cover__title__left__container {
-  display: flex;
-  justify-content: start;
 }
 
 .aligned-text {
@@ -110,6 +106,7 @@
 
 .cover__title__text-left {
   display: flex;
+  justify-content: start;
   line-height: 114px;
 }
 
@@ -117,23 +114,17 @@
   letter-spacing: 0.6em;
 }
 
-.cover__title__center__container {
+.aligned-text_center {
   display: flex;
   justify-content: center;
-}
-
-.aligned-text_center {
   text-align: center;
   text-indent: 0.3em;
   line-height: 114px;
 }
 
-.cover__title__right__container {
+.aligned-text_right {
   display: flex;
   justify-content: flex-end;
-}
-
-.aligned-text_right {
   text-align: right;
   line-height: 114px;
   margin-right: -0.3em;
@@ -206,6 +197,7 @@
   background-repeat: no-repeat;
   background-size: cover;
   background-position: -115px top;
+  z-index: 0;
 }
 
 .card_type_film {
